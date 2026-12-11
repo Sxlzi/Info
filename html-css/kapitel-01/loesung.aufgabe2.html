@@ -1,0 +1,31 @@
+Fehlercode
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!--   Element head is missing a required instance of child element title.
+       Head fehlt title als Element.-->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+    <h1>Meine tolle Webseite</h2>
+        <!--  End tag h2 seen, but there were open elements.
+         End tag stimmt nicht überein es müsste h1 sein.-->
+    <p>Text</p>
+<ol>
+    <!-- Element ul not allowed as child of element ol in this context.
+     ol darf nicht mit ul geschlossen werden. -->
+    <!-- Unclosed element ol. ol ist nicht geschlossen. -->
+    <li>Zimmer aufräumen
+    <li>Hausaufgaben machen<br>Mit Bello Gassi gehen</li>
+    <li>Spülmaschine ausräumen</li>
+
+<ul>
+    <!-- Unclosed element ul. ul ist nicht geschlossen. -->
+     <!-- Element ul not allowed as child of element ol in this context.
+     ol darf nicht mit ul geschlossen werden. -->
+</body>
+<!-- End tag for body seen, but there were unclosed elements.
+ body ist eigentlich richtig aber, da in body nicht alles geschlossen ist, ist es auch falsch.  -->
+</html>
